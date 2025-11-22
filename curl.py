@@ -1,0 +1,5 @@
+main_url='https://qa-scooter.praktikum-services.ru'
+courier_url='/api/v1/courier'
+courier_login_url='/api/v1/courier/login'
+orders_url='/api/v1/orders'
+cancel_order_url='/api/v1/orders/cancel'
